@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0017-letter-combinations-of-a-phone-number](https://github.com/shahilaqeel90/LeetCode-Solutions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0344-reverse-string](https://github.com/shahilaqeel90/LeetCode-Solutions/tree/master/0344-reverse-string) |
 | [0412-fizz-buzz](https://github.com/shahilaqeel90/LeetCode-Solutions/tree/master/0412-fizz-buzz) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/shahilaqeel90/LeetCode-Solutions/tree/master/1832-check-if-the-sentence-is-pangram) |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0017-letter-combinations-of-a-phone-number](https://github.com/shahilaqeel90/LeetCode-Solutions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0202-happy-number](https://github.com/shahilaqeel90/LeetCode-Solutions/tree/master/0202-happy-number) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/shahilaqeel90/LeetCode-Solutions/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/shahilaqeel90/LeetCode-Solutions/tree/master/3442-maximum-difference-between-even-and-odd-frequency-i) |
@@ -97,4 +99,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1672-richest-customer-wealth](https://github.com/shahilaqeel90/LeetCode-Solutions/tree/master/1672-richest-customer-wealth) |
+## Backtracking
+|  |
+| ------- |
+| [0017-letter-combinations-of-a-phone-number](https://github.com/shahilaqeel90/LeetCode-Solutions/tree/master/0017-letter-combinations-of-a-phone-number) |
 <!---LeetCode Topics End-->
